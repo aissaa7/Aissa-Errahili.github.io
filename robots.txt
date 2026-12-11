@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aissa-errahili.github.io/sitemap.xml
