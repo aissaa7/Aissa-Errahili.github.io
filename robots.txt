@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aissa-errahili.github.io/sitemap.xml
+Sitemap: https://aissaa7.github.io/Aissa-Errahili.github.io/sitemap.xml
